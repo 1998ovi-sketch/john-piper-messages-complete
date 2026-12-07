@@ -161,7 +161,7 @@
   },
   {
     "url": "https://www.desiringgod.org/messages/too-many-settle-for-too-little-in-bible-reading",
-    "reason": "no downloadable audio URL"
+    "reason": "resource HTTP 429"
   },
   {
     "url": "https://www.desiringgod.org/messages/unless-god-gives-you-god",
@@ -185,6 +185,10 @@
   },
   {
     "url": "https://www.desiringgod.org/messages/what-is-submission-in-marriage",
+    "reason": "no downloadable audio URL"
+  },
+  {
+    "url": "https://www.desiringgod.org/messages/the-beauty-and-behavior-of-a-godly-woman",
     "reason": "no downloadable audio URL"
   },
   {
@@ -261,10 +265,6 @@
   },
   {
     "url": "https://www.desiringgod.org/messages/fuel-for-the-furnace",
-    "reason": "no downloadable audio URL"
-  },
-  {
-    "url": "https://www.desiringgod.org/messages/preach-the-word-with-french-interpretation",
     "reason": "no downloadable audio URL"
   },
   {
@@ -434,6 +434,10 @@
   {
     "url": "https://www.desiringgod.org/messages/enjoying-god-and-the-transformation-of-culture",
     "reason": "no downloadable audio URL"
+  },
+  {
+    "url": "https://www.desiringgod.org/messages/the-supremacy-of-god-in-preaching",
+    "reason": "resource HTTP 429"
   },
   {
     "url": "https://www.desiringgod.org/messages/what-is-baptism-and-does-it-save",
